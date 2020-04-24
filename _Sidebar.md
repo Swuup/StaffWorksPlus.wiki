@@ -1,3 +1,0 @@
-Home
-
-Permissions and Commands
