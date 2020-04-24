@@ -1,2 +1,3 @@
-Home\n
+Home
+
 Permissions and Commands
